@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Commandes</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<h2>Commandes</h2>
+
+<table>
+<tr>
+    <th>ID</th>
+    <th>Client</th>
+    <th>Date</th>
+</tr>
+{% for c in commandes %}
+<tr>
+    <td>{{ c.id }}</td>
+    <td>{{ c.client }}</td>
+    <td>{{ c.order_date }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/">Retour</a>
+</body>
+</html>
